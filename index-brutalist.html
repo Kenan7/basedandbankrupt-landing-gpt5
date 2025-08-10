@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>basedandbankrupt — Bare-bones Brutalist</title>
+  <meta name="description" content="Fund tiny needs. Save scrappy projects. Join the waitlist for basedandbankrupt.com.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='black'/%3E%3Ctext x='50' y='58' text-anchor='middle' font-size='60' fill='white' font-family='Inter,Arial,sans-serif'%3Eb%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent: '#FFE500'
+          },
+          fontFamily: {
+            inter: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            space: ['Space Mono', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+  <style>
+    .outline-brut { box-shadow: inset 0 0 0 2px #000; }
+    .focus-brut:focus { outline: 3px solid #FFE500; outline-offset: 2px; }
+  </style>
+</head>
+<body class="bg-white text-black font-inter">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-accent text-black px-3 py-2">Skip to content</a>
+  <header class="border-b-2 border-black">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="font-space font-bold text-xl uppercase tracking-widest">basedandbankrupt</span>
+        <span class="px-2 py-1 text-xs border-2 border-black">beta</span>
+      </div>
+      <nav class="text-sm">
+        <a href="#features" class="underline">Features</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="border-b-2 border-black">
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 class="text-5xl md:text-6xl font-extrabold leading-tight tracking-tight">
+            Fund tiny needs. Save scrappy projects.
+          </h1>
+          <p class="mt-4 text-xl max-w-prose">
+            Founders post a shopping list. You back an item. They ship. You collect badges.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="#waitlist" data-track="cta-primary" class="focus-brut inline-flex items-center justify-center px-6 py-3 bg-black text-white outline-brut hover:bg-accent hover:text-black transition-colors">
+              Join the Waitlist
+            </a>
+            <a href="#features" class="focus-brut inline-flex items-center justify-center px-6 py-3 bg-white text-black outline-brut hover:bg-black hover:text-white transition-colors">
+              See Features
+            </a>
+          </div>
+        </div>
+        <div aria-hidden="true" class="md:justify-self-end w-full">
+          <!-- Checklist mock card -->
+          <div class="outline-brut p-4 md:p-6">
+            <div class="flex items-center justify-between">
+              <span class="uppercase text-xs tracking-wider">Shopping List</span>
+              <span class="text-xs">Project: coolapp.xyz</span>
+            </div>
+            <ul class="mt-4 space-y-3">
+              <li class="flex items-center gap-3">
+                <input type="checkbox" disabled class="appearance-none w-5 h-5 border-2 border-black">
+                <span class="flex-1">Domain renewal (1 yr)</span>
+                <span class="px-2 py-1 text-xs outline-brut">$12</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <input type="checkbox" disabled class="appearance-none w-5 h-5 border-2 border-black">
+                <span class="flex-1">Landing page icons</span>
+                <span class="px-2 py-1 text-xs outline-brut">$24</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <input type="checkbox" disabled class="appearance-none w-5 h-5 border-2 border-black">
+                <span class="flex-1">1 month hosting</span>
+                <span class="px-2 py-1 text-xs outline-brut">$8</span>
+              </li>
+            </ul>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-sm">Progress</span>
+              <span class="text-sm">0/3 funded</span>
+            </div>
+            <div class="mt-2 h-2 bg-black/10">
+              <div class="h-full bg-black" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="border-b-2 border-black">
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+        <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Why Back This Way?</h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="outline-brut p-6">
+            <div class="font-space uppercase text-xs tracking-widest">Micro-backing</div>
+            <p class="mt-2">Back a concrete item — hosting, icons, coffee. No mystery funds.</p>
+          </div>
+          <div class="outline-brut p-6">
+            <div class="font-space uppercase text-xs tracking-widest">Transparent Roadmaps</div>
+            <p class="mt-2">See exactly what your dollars unlock, item by item.</p>
+          </div>
+          <div class="outline-brut p-6">
+            <div class="font-space uppercase text-xs tracking-widest">Playful Rewards</div>
+            <p class="mt-2">Earn badges, climb the board, flex your taste — just for fun.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist anchor -->
+    <section id="waitlist" class="">
+      <div class="max-w-6xl mx-auto px-4 py-12">
+        <div class="outline-brut p-6 md:p-8">
+          <h3 class="text-2xl font-bold">Join the Waitlist</h3>
+          <p class="mt-2">Drop your email. We’ll ping you when we open up.</p>
+          <form class="mt-6 flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('Thanks! You\'re on the list.');">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" required placeholder="you@internet.com" class="focus-brut outline-brut px-4 py-3 w-full" />
+            <button type="submit" class="focus-brut px-6 py-3 bg-black text-white outline-brut hover:bg-accent hover:text-black transition-colors">Notify Me</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t-2 border-black">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+      <span>© <span id="y"></span> basedandbankrupt</span>
+      <span class="text-neutral-600">Made for the scrappy web.</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+

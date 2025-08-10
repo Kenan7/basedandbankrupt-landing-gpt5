@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>basedandbankrupt — Landing Page Variations</title>
+  <meta name="description" content="Choose your style for basedandbankrupt.com">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23111'/%3E%3Ctext x='50' y='58' text-anchor='middle' font-size='50' fill='white' font-family='sans-serif'%3EB%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          animation: {
+            'fade-in': 'fadeIn 0.5s ease-in-out',
+            'slide-up': 'slideUp 0.5s ease-out'
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' }
+            },
+            slideUp: {
+              '0%': { transform: 'translateY(20px)', opacity: '0' },
+              '100%': { transform: 'translateY(0)', opacity: '1' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 font-['Inter',sans-serif]">
+  <div class="min-h-screen py-12 px-4">
+    <div class="max-w-7xl mx-auto">
+      <!-- Header -->
+      <div class="text-center mb-12 animate-fade-in">
+        <h1 class="text-5xl font-bold mb-4 gradient-text">basedandbankrupt</h1>
+        <p class="text-xl text-gray-600 mb-2">Landing Page Style Switcher</p>
+        <p class="text-gray-500">Choose a variation to preview the different designs</p>
+      </div>
+
+      <!-- Grid of variations -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 animate-slide-up">
+        
+        <!-- Brutalist -->
+        <a href="index-brutalist.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-gray-400">
+            <div class="h-48 relative overflow-hidden bg-black">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-6xl font-black text-white mb-2">BRUT</div>
+                  <div class="w-full h-2 bg-yellow-400"></div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">1. Bare-bones Brutalist</h3>
+              <p class="text-sm text-gray-600 mb-3">Loud, utilitarian, honest. Big type, thick borders.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 bg-black text-white">Black</span>
+                <span class="px-2 py-1 bg-white border border-black">White</span>
+                <span class="px-2 py-1 bg-yellow-400 text-black">#FFE500</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Pastel -->
+        <a href="index-pastel.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-pink-200">
+            <div class="h-48 relative overflow-hidden" style="background: linear-gradient(135deg, #FFC2D1 0%, #B5EAEA 100%)">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-5xl">🌸</div>
+                  <div class="mt-2 text-white font-semibold">Soft & Gentle</div>
+                </div>
+              </div>
+              <svg class="absolute -bottom-10 -right-10 w-32 h-32 opacity-30" viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="80" fill="white"/>
+              </svg>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">2. Soft Pastel Minimal</h3>
+              <p class="text-sm text-gray-600 mb-3">Calm, friendly, optimistic with floating blobs.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 rounded-full" style="background: #FFC2D1; color: #222;">Pink</span>
+                <span class="px-2 py-1 rounded-full" style="background: #B5EAEA; color: #222;">Blue</span>
+                <span class="px-2 py-1 rounded-full" style="background: #FAF7F5; color: #222;">Cream</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Neon -->
+        <a href="index-neon.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-cyan-400">
+            <div class="h-48 relative overflow-hidden bg-gray-900">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-3xl font-mono" style="color: #12F7D6; text-shadow: 0 0 20px #12F7D6;">
+                    &gt; NEON_
+                  </div>
+                  <div class="mt-2 text-sm font-mono" style="color: #F806CC;">
+                    [CYBERPUNK]
+                  </div>
+                </div>
+              </div>
+              <div class="absolute top-0 left-0 w-full h-px" style="background: linear-gradient(90deg, transparent, #12F7D6, transparent); opacity: 0.5;"></div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">3. Neon Cyberpunk</h3>
+              <p class="text-sm text-gray-600 mb-3">Dark terminal vibes, glowing effects, hacker aesthetic.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 text-white" style="background: #0B0B10;">Dark</span>
+                <span class="px-2 py-1 bg-gray-900 text-white" style="color: #12F7D6;">Cyan</span>
+                <span class="px-2 py-1 bg-gray-900 text-white" style="color: #F806CC;">Pink</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Newspaper -->
+        <a href="index-newspaper.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-gray-400">
+            <div class="h-48 relative overflow-hidden bg-stone-50">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-xs uppercase tracking-widest text-gray-600 mb-1">Est. 2025</div>
+                  <div class="text-3xl font-serif text-gray-900 border-b-2 border-gray-900 pb-2">The Daily</div>
+                  <div class="text-xs uppercase tracking-wider text-gray-600 mt-2">Editorial</div>
+                </div>
+              </div>
+              <div class="absolute inset-0 opacity-5" style="background-image: radial-gradient(circle, #000 20%, transparent 20%); background-size: 4px 4px;"></div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">4. Newspaper Monochrome</h3>
+              <p class="text-sm text-gray-600 mb-3">Editorial, credible, classic newspaper layout.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 bg-gray-900 text-white">Black</span>
+                <span class="px-2 py-1 bg-gray-100 text-gray-900">Gray</span>
+                <span class="px-2 py-1 border border-gray-400">Serif</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Stickers -->
+        <a href="index-stickers.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-yellow-400">
+            <div class="h-48 relative overflow-hidden bg-gradient-to-br from-white to-gray-50">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="flex gap-3">
+                  <div class="w-16 h-16 bg-red-400 rounded-2xl flex items-center justify-center text-2xl transform rotate-6">🚀</div>
+                  <div class="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center text-2xl transform -rotate-6">⭐</div>
+                  <div class="w-16 h-16 bg-teal-400 rounded-2xl flex items-center justify-center text-2xl transform rotate-12">💡</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">5. Playful Sticker Sheet</h3>
+              <p class="text-sm text-gray-600 mb-3">Fun, quirky, colorful sticker aesthetic.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 rounded-full text-white" style="background: #FF6B6B;">Red</span>
+                <span class="px-2 py-1 rounded-full text-gray-900" style="background: #FFD166;">Yellow</span>
+                <span class="px-2 py-1 rounded-full text-white" style="background: #4ECDC4;">Teal</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Premium -->
+        <a href="index-premium.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-yellow-600">
+            <div class="h-48 relative overflow-hidden" style="background: #0E0E10;">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-4xl font-serif italic" style="color: #C9A227;">Premium</div>
+                  <div class="w-24 h-px mx-auto mt-3" style="background: linear-gradient(90deg, transparent, #C9A227, transparent);"></div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">6. Premium Minimal</h3>
+              <p class="text-sm text-gray-600 mb-3">Luxe, understated, gold accents, serif type.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 text-white" style="background: #0E0E10;">Dark</span>
+                <span class="px-2 py-1 bg-white border border-gray-300">White</span>
+                <span class="px-2 py-1 text-gray-900" style="background: #C9A227;">Gold</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        
+        <!-- Hand-Drawn -->
+        <a href="index-handdrawn.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-amber-400">
+            <div class="h-48 relative overflow-hidden" style="background: #FFF7E9;">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-5xl" style="color:#2D2A26;">✏️</div>
+                  <div class="mt-2 text-sm" style="color:#2D2A26;">Cozy Hand-Drawn</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">7. Cozy Hand-Drawn</h3>
+              <p class="text-sm text-gray-600 mb-3">Warm sketchbook vibe with doodle elements.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1" style="background:#FFF7E9; border:1px solid #E2D8C8;">Paper</span>
+                <span class="px-2 py-1 text-white" style="background:#2D2A26;">Ink</span>
+                <span class="px-2 py-1 text-white" style="background:#FF9F1C;">Orange</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Glassmorphism -->
+        <a href="index-glass.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-purple-400">
+            <div class="h-48 relative overflow-hidden" style="background: radial-gradient(600px 300px at 20% 0%, #0EA5E9 0%, transparent 60%), radial-gradient(600px 300px at 100% 50%, #7C3AED 0%, transparent 60%), #0f1220;">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-4xl text-white/80">🪟</div>
+                  <div class="mt-2 text-sm text-white/80">Frosted Glass</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">8. Glassmorphism Frosted</h3>
+              <p class="text-sm text-gray-600 mb-3">Modern frosted cards over a gradient field.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 text-white" style="background:#0EA5E9;">Cyan</span>
+                <span class="px-2 py-1 text-white" style="background:#7C3AED;">Violet</span>
+                <span class="px-2 py-1 bg-gray-900 text-white">Dark</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Retro 90s -->
+        <a href="index-retro.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-blue-400">
+            <div class="h-48 relative overflow-hidden" style="background: linear-gradient(90deg, #0026FF, #FF00A6, #00E5FF);">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-3xl font-mono text-white">RETRO_90s</div>
+                  <div class="mt-2 text-xs text-white">GeoCities nostalgia</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">9. Retro 90s Web</h3>
+              <p class="text-sm text-gray-600 mb-3">Pixel vibes, marquee headline, chunky borders.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 text-white" style="background:#0026FF;">Blue</span>
+                <span class="px-2 py-1 text-white" style="background:#FF00A6;">Hot Pink</span>
+                <span class="px-2 py-1 text-white" style="background:#00E5FF;">Cyan</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Terminal Hacker -->
+        <a href="index-terminal.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-green-400">
+            <div class="h-48 relative overflow-hidden bg-black">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-2xl font-mono" style="color:#00FF85; text-shadow:0 0 10px #00FF85;">&gt;_</div>
+                  <div class="mt-2 text-sm font-mono" style="color:#00FF85;">Terminal Hacker</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">10. Terminal Hacker</h3>
+              <p class="text-sm text-gray-600 mb-3">CLI aesthetic, scanlines, phosphor green.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 bg-black text-white">Dark</span>
+                <span class="px-2 py-1 text-black" style="background:#00FF85;">Phosphor</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Bauhaus Geometric -->
+        <a href="index-bauhaus.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-teal-400">
+            <div class="h-48 relative overflow-hidden bg-[#F1F1F1]">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="flex gap-3 items-center">
+                  <div class="w-12 h-12 rounded-full" style="background:#E63946;"></div>
+                  <div class="w-12 h-12" style="background:#2A9D8F;"></div>
+                  <div class="w-12 h-12" style="background:#F4A261;"></div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">11. Bauhaus Geometric</h3>
+              <p class="text-sm text-gray-600 mb-3">Bold shapes, primary colors, crisp grid.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 text-white" style="background:#E63946;">Red</span>
+                <span class="px-2 py-1 text-white" style="background:#457B9D;">Blue</span>
+                <span class="px-2 py-1 text-white" style="background:#2A9D8F;">Teal</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        
+        <!-- Swiss Grid -->
+        <a href="index-swiss.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-red-400">
+            <div class="h-48 relative overflow-hidden bg-white">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="w-24 h-px bg-black mx-auto mb-3"></div>
+                  <div class="text-xl tracking-wide">SWISS GRID</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">12. Swiss Grid Precision</h3>
+              <p class="text-sm text-gray-600 mb-3">Clean grid, strong type, minimal UI.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 bg-black text-white">Black</span>
+                <span class="px-2 py-1 border border-gray-300">White</span>
+                <span class="px-2 py-1 text-white" style="background:#E60023;">Red</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Gradient Blobs + Photos -->
+        <a href="index-gradient.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-orange-300">
+            <div class="h-48 relative overflow-hidden" style="background: radial-gradient(60% 60% at 10% 10%, #FF7A59 0%, transparent 60%), radial-gradient(60% 60% at 90% 70%, #6EE7B7 0%, transparent 60%), #fff;">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-3xl">🟠🟢</div>
+                  <div class="mt-2 text-sm text-gray-700">Blobs + Photos</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">13. Gradient Blobs + Photos</h3>
+              <p class="text-sm text-gray-600 mb-3">Friendly modern gradients with photo masks.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 text-white" style="background:#FF7A59;">Coral</span>
+                <span class="px-2 py-1 text-white" style="background:#6EE7B7;">Mint</span>
+                <span class="px-2 py-1 border border-gray-300">White</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Zine Cutout -->
+        <a href="index-zine.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-pink-400">
+            <div class="h-48 relative overflow-hidden bg-[#FAFAFA]">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="inline-block px-2 py-1 text-white" style="background:#E91E63">Zine</div>
+                  <div class="inline-block px-2 py-1 border border-black ml-2">Cutout</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">14. Magazine Zine Cutout</h3>
+              <p class="text-sm text-gray-600 mb-3">Editorial collage with cutout labels.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 text-white" style="background:#E91E63;">Pink</span>
+                <span class="px-2 py-1 text-white" style="background:#00BCD4;">Cyan</span>
+                <span class="px-2 py-1 border border-gray-300">Paper</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Billboard Big Type -->
+        <a href="index-billboard.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-cyan-300">
+            <div class="h-48 relative overflow-hidden bg-[#0B0B0B]">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-5xl font-bold text-white">BIG TYPE</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">15. Billboard Big Type</h3>
+              <p class="text-sm text-gray-600 mb-3">Oversized typography, minimal layout.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 bg-black text-white">Black</span>
+                <span class="px-2 py-1 bg-white border border-gray-300">White</span>
+                <span class="px-2 py-1" style="background:#33E1ED">Accent</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Clipboard Skeuo -->
+        <a href="index-clipboard.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-blue-400">
+            <div class="h-48 relative overflow-hidden" style="background:#D6C4A0;">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="w-28 h-4 rounded bg-[#3B82F6]"></div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">16. Skeuomorphic Clipboard</h3>
+              <p class="text-sm text-gray-600 mb-3">Cozy clipboard + paper checklist.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1" style="background:#D6C4A0">Kraft</span>
+                <span class="px-2 py-1 border border-gray-300">Paper</span>
+                <span class="px-2 py-1 text-white" style="background:#3B82F6">Accent</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Dark Neon -->
+        <a href="index-dark-neon.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-cyan-400">
+            <div class="h-48 relative overflow-hidden" style="background:#0B1220;">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-3xl" style="color:#22D3EE;">NEON</div>
+                  <div class="mt-1 text-sm" style="color:#A78BFA;">FOCUS</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">17. Dark Focus Neon</h3>
+              <p class="text-sm text-gray-600 mb-3">Minimal dark with electric accents.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 bg-black text-white">Dark</span>
+                <span class="px-2 py-1" style="background:#22D3EE">Cyan</span>
+                <span class="px-2 py-1" style="background:#A78BFA">Purple</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Product Hunt-esque -->
+        <a href="index-producthunt.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-amber-300">
+            <div class="h-48 relative overflow-hidden bg-white">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="flex -space-x-3">
+                  <img src="https://i.pravatar.cc/48?img=11" class="w-10 h-10 rounded-full border-2 border-white" alt=""/>
+                  <img src="https://i.pravatar.cc/48?img=22" class="w-10 h-10 rounded-full border-2 border-white" alt=""/>
+                  <img src="https://i.pravatar.cc/48?img=33" class="w-10 h-10 rounded-full border-2 border-white" alt=""/>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">18. Product Hunt-esque</h3>
+              <p class="text-sm text-gray-600 mb-3">Familiar startup clean with avatars.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 bg-white border border-gray-300">White</span>
+                <span class="px-2 py-1 bg-gray-900 text-white">Ink</span>
+                <span class="px-2 py-1 text-white" style="background:#F59E0B">Accent</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Claymorphic -->
+        <a href="index-clay.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-purple-300">
+            <div class="h-48 relative overflow-hidden" style="background:#F6F6FB;">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="w-24 h-10 rounded-xl" style="background:#fff; box-shadow: inset 6px 6px 12px rgba(0,0,0,.06), inset -6px -6px 12px rgba(255,255,255,.8);"></div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">19. Claymorphic Cards</h3>
+              <p class="text-sm text-gray-600 mb-3">Soft, tactile cards with depth.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1" style="background:#F6F6FB">BG</span>
+                <span class="px-2 py-1 text-white" style="background:#6C5CE7">Purple</span>
+                <span class="px-2 py-1" style="background:#55EFC4">Mint</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Emoji First -->
+        <a href="index-emoji.html" class="block group">
+          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-green-300">
+            <div class="h-48 relative overflow-hidden bg-white">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="text-5xl">😀✨</div>
+                  <div class="mt-2 text-sm text-gray-700">Emoji First</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2">20. Emoji-First Fun</h3>
+              <p class="text-sm text-gray-600 mb-3">Approachable, playful, instantly clear.</p>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 bg-white border border-gray-300">White</span>
+                <span class="px-2 py-1" style="background:#10B981; color:#fff;">Green</span>
+                <span class="px-2 py-1" style="background:#F43F5E; color:#fff;">Rose</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- Info section -->
+      <div class="mt-16 text-center animate-fade-in">
+        <div class="inline-flex items-center gap-2 px-6 py-3 bg-gray-100 rounded-full text-sm text-gray-600">
+          <span>💡</span>
+          <span>Each variation uses the same content but different visual styles</span>
+        </div>
+      </div>
+
+      <!-- Quick stats -->
+      <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+        <div class="text-center">
+          <div class="text-2xl font-bold text-gray-900">20</div
+          <div class="text-sm text-gray-600">Variations</div>
+        </div>
+        <div class="text-center">
+          <div class="text-2xl font-bold text-gray-900">Hero + Features</div>
+          <div class="text-sm text-gray-600">Sections</div>
+        </div>
+        <div class="text-center">
+          <div class="text-2xl font-bold text-gray-900">Waitlist</div>
+          <div class="text-sm text-gray-600">CTA Focus</div>
+        </div>
+        <div class="text-center">
+          <div class="text-2xl font-bold text-gray-900">Responsive</div>
+          <div class="text-sm text-gray-600">All Devices</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="mt-20 py-8 border-t border-gray-200">
+    <div class="text-center text-sm text-gray-600">
+      <p>basedandbankrupt.com — Landing Page Variations</p>
+      <p class="mt-2">Built with HTML, CSS (Tailwind), and minimal JS</p>
+    </div>
+  </footer>
+</body>
+</html>

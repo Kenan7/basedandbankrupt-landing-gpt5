@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>basedandbankrupt — Billboard Big Type</title>
+  <meta name="description" content="Back a line item. Make it real. Big type minimal landing.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230B0B0B'/%3E%3Ctext x='50' y='60' text-anchor='middle' font-size='42' fill='%23FFFFFF' font-family='Barlow Condensed,sans-serif'%3EB%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { barlow: ['Barlow Condensed','ui-sans-serif','system-ui','sans-serif'] } } } }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    .focus-bill:focus { outline: 2px solid #33E1ED; outline-offset: 4px; }
+  </style>
+</head>
+<body class="bg-[#0B0B0B] text-white font-barlow">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-white text-black px-3 py-2">Skip to content</a>
+  <main id="main">
+    <!-- Hero -->
+    <section class="min-h-[80vh] flex items-center">
+      <div class="max-w-6xl mx-auto px-4 w-full">
+        <h1 class="text-[14vw] leading-[0.9] font-bold tracking-tight">
+          Back a line item.<br>Make it real.
+        </h1>
+        <p class="mt-6 text-2xl text-white/70">Shopping lists from scrappy founders. You pick one.</p>
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="#waitlist" data-track="cta-primary" class="focus-bill inline-flex px-8 py-4 bg-white text-black">Join the Waitlist</a>
+          <a href="#features" class="focus-bill inline-flex px-8 py-4 border border-white/30">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features (simple) -->
+    <section id="features" class="border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-3 gap-8">
+        <div>
+          <div class="text-white/50">01</div>
+          <h3 class="text-2xl mt-2">One-minute understanding</h3>
+        </div>
+        <div>
+          <div class="text-white/50">02</div>
+          <h3 class="text-2xl mt-2">Zero-scroll clarity</h3>
+        </div>
+        <div>
+          <div class="text-white/50">03</div>
+          <h3 class="text-2xl mt-2">High-conversion CTA</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist -->
+    <section id="waitlist" class="border-t border-white/10 pb-20">
+      <div class="max-w-3xl mx-auto px-4 pt-12">
+        <h3 class="text-3xl">Join the Waitlist</h3>
+        <p class="mt-2 text-white/70">Be the first to know when we launch.</p>
+        <form class="mt-6 flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('You are in!');">
+          <label for="email" class="sr-only">Email</label>
+          <input id="email" type="email" required placeholder="you@email.com" class="focus-bill flex-1 px-6 py-4 bg-transparent border border-white/30 placeholder-white/40">
+          <button type="submit" class="focus-bill px-8 py-4 bg-white text-black">Notify Me</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-center text-white/60 text-sm">© <span id="y"></span> basedandbankrupt</div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

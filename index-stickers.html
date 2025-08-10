@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>basedandbankrupt — Sticker Edition</title>
+  <meta name="description" content="Sponsor the small stuff. Join the waitlist for basedandbankrupt.com.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23FFD166' stroke='white' stroke-width='5'/%3E%3Ctext x='50' y='58' text-anchor='middle' font-size='40' fill='%23333333' font-family='Poppins,sans-serif'%3E🎯%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'sticker-red': '#FF6B6B',
+            'sticker-yellow': '#FFD166',
+            'sticker-teal': '#4ECDC4',
+            'sticker-purple': '#A4B0F5'
+          },
+          fontFamily: {
+            poppins: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            karla: ['Karla', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          },
+          animation: {
+            'wiggle': 'wiggle 0.3s ease-in-out',
+            'float-slow': 'float 6s ease-in-out infinite',
+            'rotate-slow': 'rotate 20s linear infinite',
+            'bounce-soft': 'bounce-soft 2s ease-in-out infinite'
+          },
+          keyframes: {
+            wiggle: {
+              '0%, 100%': { transform: 'rotate(-3deg)' },
+              '50%': { transform: 'rotate(3deg)' }
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px) rotate(-2deg)' },
+              '50%': { transform: 'translateY(-10px) rotate(2deg)' }
+            },
+            rotate: {
+              '0%': { transform: 'rotate(0deg)' },
+              '100%': { transform: 'rotate(360deg)' }
+            },
+            'bounce-soft': {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-5px)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Karla:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    .sticker-shadow { 
+      filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.1));
+      transition: filter 0.3s ease;
+    }
+    .sticker-shadow:hover { 
+      filter: drop-shadow(4px 4px 8px rgba(0,0,0,0.15));
+    }
+    .sticker-outline {
+      stroke: white;
+      stroke-width: 3;
+      stroke-linejoin: round;
+    }
+    .wiggle-hover:hover { animation: wiggle 0.3s ease-in-out; }
+    .focus-sticker:focus { outline: 3px solid #FFD166; outline-offset: 3px; border-radius: 24px; }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-float-slow, .animate-rotate-slow, .animate-bounce-soft { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 font-karla">
+  <!-- Floating stickers background -->
+  <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
+    <svg class="absolute top-10 left-10 w-24 h-24 animate-float-slow opacity-20" viewBox="0 0 100 100" style="animation-delay: 0s">
+      <rect x="10" y="10" width="80" height="80" rx="20" fill="#FFD166" transform="rotate(15 50 50)"/>
+    </svg>
+    <svg class="absolute top-32 right-20 w-20 h-20 animate-float-slow opacity-20" viewBox="0 0 100 100" style="animation-delay: 2s">
+      <circle cx="50" cy="50" r="40" fill="#4ECDC4"/>
+    </svg>
+    <svg class="absolute bottom-20 left-1/4 w-16 h-16 animate-rotate-slow opacity-15">
+      <polygon points="50,10 90,35 75,80 25,80 10,35" fill="#A4B0F5"/>
+    </svg>
+  </div>
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-sticker-yellow text-gray-800 px-3 py-2 rounded-full">Skip to content</a>
+  
+  <header class="relative z-10 py-6">
+    <div class="max-w-6xl mx-auto px-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="font-poppins font-bold text-xl">basedandbankrupt</span>
+        <div class="px-3 py-1 bg-sticker-red text-white rounded-full text-xs wiggle-hover sticker-shadow">
+          NEW!
+        </div>
+      </div>
+      <nav>
+        <a href="#features" class="text-gray-600 hover:text-gray-900">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="relative z-10">
+    <!-- Hero -->
+    <section class="px-4 py-12 md:py-20">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center relative">
+          <!-- Decorative stickers around headline -->
+          <div class="absolute -top-8 left-1/2 -translate-x-1/2 md:left-10 md:translate-x-0">
+            <div class="wiggle-hover sticker-shadow animate-bounce-soft">
+              <svg width="80" height="80" viewBox="0 0 100 100">
+                <g class="sticker-outline" fill="#FF6B6B">
+                  <rect x="20" y="20" width="60" height="60" rx="15" transform="rotate(-10 50 50)"/>
+                  <text x="50" y="58" text-anchor="middle" font-size="30" fill="white">💡</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="absolute top-0 right-10 hidden md:block">
+            <div class="wiggle-hover sticker-shadow animate-bounce-soft" style="animation-delay: 0.5s">
+              <svg width="70" height="70" viewBox="0 0 100 100">
+                <g class="sticker-outline" fill="#4ECDC4">
+                  <circle cx="50" cy="50" r="35"/>
+                  <text x="50" y="58" text-anchor="middle" font-size="30" fill="white">🚀</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <h1 class="font-poppins text-5xl md:text-6xl font-bold relative z-10">
+            Sponsor the <span class="text-sticker-yellow">small stuff</span>.
+          </h1>
+          <p class="mt-6 text-xl text-gray-600 max-w-2xl mx-auto">
+            Add a domain here, a logo there. Watch projects come alive, one sticker-sized contribution at a time.
+          </p>
+
+          <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="#waitlist" data-track="cta-primary" class="focus-sticker inline-flex items-center gap-2 px-8 py-4 bg-sticker-yellow text-gray-900 rounded-full font-poppins font-semibold hover:scale-105 transition-transform wiggle-hover sticker-shadow">
+              Join the Waitlist
+              <span class="text-xl">✨</span>
+            </a>
+            <a href="#features" class="focus-sticker inline-flex items-center gap-2 px-8 py-4 bg-white border-2 border-gray-200 rounded-full hover:border-sticker-purple transition-colors">
+              See Examples
+              <span class="text-xl">👀</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Shopping list as sticker sheet -->
+        <div class="mt-20 max-w-3xl mx-auto">
+          <div class="bg-gradient-to-br from-gray-50 to-white rounded-3xl p-8 border-2 border-gray-100">
+            <div class="text-center mb-6">
+              <span class="inline-flex items-center gap-2 px-4 py-2 bg-sticker-purple/10 text-sticker-purple rounded-full text-sm font-poppins font-semibold">
+                <span>🎯</span> Project: MakerTool
+              </span>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+              <!-- Sticker items -->
+              <div class="group cursor-pointer">
+                <div class="wiggle-hover sticker-shadow transform hover:scale-110 transition-transform">
+                  <svg width="100%" viewBox="0 0 150 150">
+                    <g class="sticker-outline" fill="#FFD166">
+                      <rect x="20" y="40" width="110" height="70" rx="35" transform="rotate(-5 75 75)"/>
+                      <text x="75" y="70" text-anchor="middle" font-size="14" fill="#333" font-family="Poppins">Domain</text>
+                      <text x="75" y="90" text-anchor="middle" font-size="20" fill="#333" font-weight="bold">$12</text>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              
+              <div class="group cursor-pointer">
+                <div class="wiggle-hover sticker-shadow transform hover:scale-110 transition-transform">
+                  <svg width="100%" viewBox="0 0 150 150">
+                    <g class="sticker-outline" fill="#4ECDC4">
+                      <circle cx="75" cy="75" r="50" transform="rotate(10 75 75)"/>
+                      <text x="75" y="70" text-anchor="middle" font-size="14" fill="white" font-family="Poppins">Icons</text>
+                      <text x="75" y="90" text-anchor="middle" font-size="20" fill="white" font-weight="bold">$35</text>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              
+              <div class="group cursor-pointer">
+                <div class="wiggle-hover sticker-shadow transform hover:scale-110 transition-transform">
+                  <svg width="100%" viewBox="0 0 150 150">
+                    <g class="sticker-outline" fill="#FF6B6B">
+                      <path d="M75,25 L100,50 L100,100 L75,125 L50,100 L50,50 Z" transform="rotate(-8 75 75)"/>
+                      <text x="75" y="70" text-anchor="middle" font-size="14" fill="white" font-family="Poppins">API</text>
+                      <text x="75" y="90" text-anchor="middle" font-size="20" fill="white" font-weight="bold">$20</text>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              
+              <div class="group cursor-pointer opacity-50">
+                <div class="sticker-shadow">
+                  <svg width="100%" viewBox="0 0 150 150">
+                    <g class="sticker-outline" fill="#A4B0F5">
+                      <rect x="25" y="45" width="100" height="60" rx="30" transform="rotate(7 75 75)"/>
+                      <text x="75" y="70" text-anchor="middle" font-size="14" fill="white" font-family="Poppins">Coffee</text>
+                      <text x="75" y="90" text-anchor="middle" font-size="16" fill="white">Funded! ✓</text>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              
+              <div class="group cursor-pointer">
+                <div class="wiggle-hover sticker-shadow transform hover:scale-110 transition-transform">
+                  <svg width="100%" viewBox="0 0 150 150">
+                    <g class="sticker-outline" fill="#FFD166">
+                      <polygon points="75,30 95,60 95,90 75,120 55,90 55,60" transform="rotate(-12 75 75)"/>
+                      <text x="75" y="70" text-anchor="middle" font-size="14" fill="#333" font-family="Poppins">Email</text>
+                      <text x="75" y="90" text-anchor="middle" font-size="20" fill="#333" font-weight="bold">$8</text>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-8 flex items-center justify-between px-4">
+              <span class="text-sm text-gray-600">Progress: 1/5 funded</span>
+              <div class="flex gap-1">
+                <span class="text-2xl">⭐</span>
+                <span class="text-2xl opacity-30">⭐</span>
+                <span class="text-2xl opacity-30">⭐</span>
+                <span class="text-2xl opacity-30">⭐</span>
+                <span class="text-2xl opacity-30">⭐</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-20 bg-gradient-to-b from-white to-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="font-poppins text-3xl md:text-4xl font-bold text-center mb-12">
+          How the fun works
+        </h2>
+        <div class="grid md:grid-cols-4 gap-6">
+          <div class="text-center group">
+            <div class="inline-block wiggle-hover mb-4">
+              <div class="w-20 h-20 bg-sticker-red rounded-2xl flex items-center justify-center text-3xl sticker-shadow transform group-hover:scale-110 transition-transform">
+                📝
+              </div>
+            </div>
+            <h3 class="font-poppins font-semibold mb-2">Pick-list funding</h3>
+            <p class="text-sm text-gray-600">Choose exactly what to back</p>
+          </div>
+          
+          <div class="text-center group">
+            <div class="inline-block wiggle-hover mb-4">
+              <div class="w-20 h-20 bg-sticker-yellow rounded-full flex items-center justify-center text-3xl sticker-shadow transform group-hover:scale-110 transition-transform">
+                🏅
+              </div>
+            </div>
+            <h3 class="font-poppins font-semibold mb-2">Cute badges</h3>
+            <p class="text-sm text-gray-600">Collect fun rewards</p>
+          </div>
+          
+          <div class="text-center group">
+            <div class="inline-block wiggle-hover mb-4">
+              <div class="w-20 h-20 bg-sticker-teal rounded-2xl flex items-center justify-center text-3xl sticker-shadow transform rotate-6 group-hover:scale-110 transition-transform">
+                📢
+              </div>
+            </div>
+            <h3 class="font-poppins font-semibold mb-2">Updates feed</h3>
+            <p class="text-sm text-gray-600">Watch projects grow</p>
+          </div>
+          
+          <div class="text-center group">
+            <div class="inline-block wiggle-hover mb-4">
+              <div class="w-20 h-20 bg-sticker-purple rounded-full flex items-center justify-center text-3xl sticker-shadow transform -rotate-6 group-hover:scale-110 transition-transform">
+                💖
+              </div>
+            </div>
+            <h3 class="font-poppins font-semibold mb-2">Creator shoutouts</h3>
+            <p class="text-sm text-gray-600">Get recognized & loved</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist -->
+    <section id="waitlist" class="py-20">
+      <div class="max-w-2xl mx-auto px-4 text-center">
+        <div class="inline-block mb-6">
+          <div class="px-4 py-2 bg-sticker-red/10 text-sticker-red rounded-full text-sm font-poppins font-semibold wiggle-hover">
+            🎉 Limited spots available!
+          </div>
+        </div>
+        
+        <h3 class="font-poppins text-3xl font-bold mb-4">Join the Waitlist</h3>
+        <p class="text-gray-600 mb-8">Be first to sponsor the small stuff that matters.</p>
+        
+        <form class="max-w-md mx-auto" onsubmit="event.preventDefault(); alert('Yay! You\'re on the list! 🎉');">
+          <div class="flex flex-col sm:flex-row gap-3">
+            <label class="sr-only" for="email">Email</label>
+            <input 
+              id="email" 
+              type="email" 
+              required 
+              placeholder="you@email.com" 
+              class="focus-sticker flex-1 px-6 py-3 border-2 border-gray-200 rounded-full focus:border-sticker-yellow transition-colors"
+            />
+            <button type="submit" class="focus-sticker px-8 py-3 bg-sticker-yellow text-gray-900 rounded-full font-poppins font-semibold hover:scale-105 transition-transform wiggle-hover sticker-shadow">
+              Get Early Access
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 py-8 border-t border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 text-center text-sm text-gray-600">
+      <p>© <span id="y"></span> basedandbankrupt — Made with 💖 and stickers</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

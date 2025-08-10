@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>basedandbankrupt — Retro 90s Web</title>
+  <meta name="description" content="Based & Bankrupt Dot Com! Retro 90s web vibes. Join the waitlist.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230026FF'/%3E%3Ctext x='50' y='58' text-anchor='middle' font-size='40' fill='%23FFFFFF' font-family='VT323,monospace'%3EB%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { hotpink: '#FF00A6', cyan: '#00E5FF', blue: '#0026FF' }, fontFamily: { vt: ['VT323','ui-monospace','monospace'], inter: ['Inter','ui-sans-serif','system-ui','sans-serif'] } } } }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body { background-image: repeating-linear-gradient(45deg, rgba(0,0,0,0.02) 0, rgba(0,0,0,0.02) 2px, transparent 2px, transparent 6px); }
+    .pixel { image-rendering: pixelated; }
+    .btn-pixel { box-shadow: 0 0 0 2px #000, 4px 4px 0 0 #000; }
+    .btn-pixel:hover { transform: translate(-1px, -1px); }
+    .marquee { white-space: nowrap; overflow: hidden; }
+    .marquee > span { display: inline-block; padding-left: 100%; animation: marquee 12s linear infinite; }
+    @keyframes marquee { 0% { transform: translate(0, 0); } 100% { transform: translate(-100%, 0); } }
+  </style>
+</head>
+<body class="font-inter text-black">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-yellow-300 px-3 py-2">Skip to content</a>
+
+  <header class="border-b-4 border-black" style="background: linear-gradient(90deg, #0026FF, #FF00A6, #00E5FF)">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between text-white">
+      <div class="flex items-center gap-3">
+        <span class="font-vt text-3xl">BASED&</span>
+        <span class="font-vt text-3xl">BANKRUPT</span>
+        <span class="ml-2 bg-black/30 px-2">.COM</span>
+      </div>
+      <nav class="text-sm">
+        <a href="#features" class="underline">Cool Features</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section>
+      <div class="max-w-6xl mx-auto px-4 py-12">
+        <div class="marquee mb-4"><span class="font-vt text-2xl">WELCOME TO THE COOL ZONE ✨ CLICK TO BACK A DOMAIN NAME. OR A PIZZA. ANYTHING TO SHIP. — </span></div>
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+          <div>
+            <h1 class="font-vt text-5xl leading-none" style="text-shadow: 2px 2px 0 #000, 4px 4px 0 #FF00A6; color: #00E5FF;">Based & Bankrupt Dot Com!</h1>
+            <p class="mt-4 text-xl">Click to back a domain name. Or a pizza. Anything to ship.</p>
+            <div class="mt-8 flex gap-4">
+              <a href="#waitlist" data-track="cta-primary" class="inline-flex px-6 py-3 bg-yellow-300 btn-pixel">Join the Waitlist</a>
+              <a href="#features" class="inline-flex px-6 py-3 bg-white border-2 border-black btn-pixel">See Features</a>
+            </div>
+          </div>
+          <div aria-hidden="true" class="pixel">
+            <div class="border-4 border-black p-4 bg-white">
+              <div class="font-vt text-lg">Shopping List</div>
+              <ul class="mt-3 space-y-2">
+                <li class="flex justify-between"><span>Domain renewal</span><span class="bg-blue-200 border-2 border-black px-2">$12</span></li>
+                <li class="flex justify-between"><span>Pixel art pack</span><span class="bg-pink-200 border-2 border-black px-2">$18</span></li>
+                <li class="flex justify-between opacity-60"><span class="line-through">Pizza (morale)</span><span class="bg-green-200 border-2 border-black px-2">Funded</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="border-t-4 border-dotted border-black">
+      <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-4 gap-6">
+        <div class="border-4 border-black p-4">
+          <div class="text-2xl">🧩</div>
+          <h3 class="font-vt text-2xl">Pixel badges</h3>
+          <p>Earn retro flair as you back items.</p>
+        </div>
+        <div class="border-4 border-black p-4">
+          <div class="text-2xl">📓</div>
+          <h3 class="font-vt text-2xl">Guestbook</h3>
+          <p>Sign the wall, leave a note.</p>
+        </div>
+        <div class="border-4 border-black p-4">
+          <div class="text-2xl">🚫</div>
+          <h3 class="font-vt text-2xl">Blink-free</h3>
+          <p>We kept it readable. Promise.</p>
+        </div>
+        <div class="border-4 border-black p-4">
+          <div class="text-2xl">🎵</div>
+          <h3 class="font-vt text-2xl">Good vibes</h3>
+          <p>Nostalgia without the noise.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist -->
+    <section id="waitlist">
+      <div class="max-w-6xl mx-auto px-4 py-12">
+        <div class="border-4 border-black p-6 bg-yellow-50">
+          <h3 class="font-vt text-3xl">Join the Waitlist</h3>
+          <p class="mt-2">Be first to know when we launch.</p>
+          <form class="mt-4 flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('You\'re on the list! ✨');">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" required placeholder="your@email.com" class="px-4 py-3 border-2 border-black w-full">
+            <button type="submit" class="px-6 py-3 bg-yellow-300 border-2 border-black btn-pixel">Notify Me</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t-4 border-black">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-center font-vt text-lg">© <span id="y"></span> Based & Bankrupt — Be kind, rewind.</div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

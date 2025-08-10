@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>basedandbankrupt — Zine Cutout</title>
+  <meta name="description" content="Keep the weird web alive. Zine cutout editorial collage.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23FAFAFA'/%3E%3Ctext x='50' y='58' text-anchor='middle' font-size='42' fill='%23111111' font-family='Playfair Display,serif'%3EB%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { pinkz: '#E91E63', cyanz: '#00BCD4' }, fontFamily: { playfair: ['Playfair Display','Georgia','serif'], manrope: ['Manrope','ui-sans-serif','system-ui','sans-serif'] } } } }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    .cutout { background: #FAFAFA; border: 1px solid #111; box-shadow: 6px 6px 0 #111; }
+    .focus-zine:focus { outline: 2px dashed #E91E63; outline-offset: 4px; }
+    .paper { background-image: radial-gradient(#000 1px, transparent 1px); background-size: 10px 10px; opacity: .03; }
+  </style>
+</head>
+<body class="bg-[#FAFAFA] text-[#111] font-manrope">
+  <div class="paper fixed inset-0 pointer-events-none"></div>
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-pinkz text-white px-3 py-2">Skip to content</a>
+  <header class="py-6">
+    <div class="max-w-6xl mx-auto px-4 flex items-center justify-between">
+      <span class="font-playfair text-2xl">basedandbankrupt</span>
+      <nav class="text-sm"><a href="#features" class="underline">Features</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section>
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="font-playfair text-5xl md:text-6xl leading-tight">
+            Keep the <span class="bg-pinkz text-white px-2 rotate-[-2deg] inline-block">weird web</span> alive.
+          </h1>
+          <p class="mt-4 text-xl">Back the specific bits indie projects need to ship.</p>
+          <div class="mt-8 flex gap-4 flex-wrap">
+            <a href="#waitlist" data-track="cta-primary" class="focus-zine inline-flex px-6 py-3 bg-[#111] text-white">Join the Waitlist</a>
+            <a href="#features" class="focus-zine inline-flex px-6 py-3 border border-[#111]">Learn More</a>
+          </div>
+        </div>
+        <div aria-hidden="true" class="grid grid-cols-2 gap-4">
+          <div class="cutout p-4 rotate-[-2deg]">
+            <div class="text-sm uppercase">Cutout</div>
+            <div class="mt-2 text-2xl font-playfair">Badges</div>
+          </div>
+          <div class="cutout p-4 rotate-[2deg]">
+            <div class="text-sm uppercase">Thanks Wall</div>
+            <div class="mt-2 text-2xl font-playfair" style="color:#00BCD4">Public</div>
+          </div>
+          <div class="cutout col-span-2 p-4">
+            <div class="flex items-center gap-2">
+              <span class="inline-block px-2 py-1 text-white" style="background:#E91E63">Tiny-ticket</span>
+              <span class="inline-block px-2 py-1" style="border:1px solid #111">Funding</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="features" class="border-t border-black/10">
+      <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-3 gap-6">
+        <div class="cutout p-6">
+          <h3 class="font-playfair text-xl mb-2">Mixed-media badges</h3>
+          <p>Collect zine-style badges for each backed item.</p>
+        </div>
+        <div class="cutout p-6">
+          <h3 class="font-playfair text-xl mb-2">Public thanks wall</h3>
+          <p>Your name in cutout type, forever.</p>
+        </div>
+        <div class="cutout p-6">
+          <h3 class="font-playfair text-xl mb-2">Tiny-ticket funding</h3>
+          <p>Back the pieces, not the pitch deck.</p>
+        </div>
+      </div>
+    </section>
+    <section id="waitlist" class="pb-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="cutout p-6">
+          <h3 class="font-playfair text-2xl">Join the Waitlist</h3>
+          <p class="mt-2">Be the first to know when we launch.</p>
+          <form class="mt-6 flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('Zined in!');">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" required placeholder="you@email.com" class="focus-zine flex-1 px-4 py-3 border border-[#111] bg-white">
+            <button type="submit" class="focus-zine px-6 py-3 bg-[#111] text-white">Notify Me</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-black/10">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-sm">© <span id="y"></span> basedandbankrupt</div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

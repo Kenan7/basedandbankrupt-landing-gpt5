@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>basedandbankrupt — Swiss Grid Precision</title>
+  <meta name="description" content="Fund exactly what matters. Swiss grid precision.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ffffff'/%3E%3Crect x='10' y='10' width='80' height='80' fill='none' stroke='%23111111' stroke-width='2'/%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { redacc: '#E60023' }, fontFamily: { sans: ['DM Sans','ui-sans-serif','system-ui','sans-serif'] } } } }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    .focus-swiss:focus { outline: 2px solid #E60023; outline-offset: 3px; }
+  </style>
+</head>
+<body class="bg-white text-[#111111] font-sans">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-[#E60023] text-white px-3 py-2">Skip to content</a>
+  <header class="border-b border-black/10">
+    <div class="max-w-6xl mx-auto px-4 py-6 grid grid-cols-2">
+      <div class="font-bold">basedandbankrupt</div>
+      <nav class="text-right text-sm"><a href="#features" class="underline">Features</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section>
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-[2fr_1fr] gap-10 items-start">
+        <div>
+          <h1 class="text-5xl md:text-6xl font-bold leading-tight">Fund exactly what matters.</h1>
+          <p class="mt-5 text-xl max-w-prose">Transparent itemized needs. Fast outcomes.</p>
+          <div class="mt-8 flex gap-4">
+            <a href="#waitlist" data-track="cta-primary" class="focus-swiss inline-flex px-6 py-3 bg-[#111111] text-white">Join the Waitlist</a>
+            <a href="#features" class="focus-swiss inline-flex px-6 py-3 border border-black/20">Learn More</a>
+          </div>
+        </div>
+        <aside aria-label="Checklist" class="border border-black/20 p-4 self-start">
+          <div class="text-xs uppercase tracking-wider text-black/60">Checklist</div>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li class="flex justify-between"><span>Type system refactor</span><span class="px-2 py-1 border border-black/20">$40</span></li>
+            <li class="flex justify-between"><span>Landing icons</span><span class="px-2 py-1 border border-black/20">$24</span></li>
+            <li class="flex justify-between opacity-50"><span class="line-through">Domain</span><span class="px-2 py-1 border border-black/20">Funded</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+    <section id="features" class="border-t border-black/10">
+      <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-3 gap-8">
+        <div>
+          <div class="h-px bg-black"></div>
+          <h3 class="mt-4 text-xl font-bold">Grid-aligned clarity</h3>
+          <p class="mt-2 text-black/70">A layout that respects your attention.</p>
+        </div>
+        <div>
+          <div class="h-px bg-black"></div>
+          <h3 class="mt-4 text-xl font-bold">Direct impact</h3>
+          <p class="mt-2 text-black/70">Fund items, unlock progress immediately.</p>
+        </div>
+        <div>
+          <div class="h-px bg-black"></div>
+          <h3 class="mt-4 text-xl font-bold">No cognitive load</h3>
+          <p class="mt-2 text-black/70">Simple choices, visible outcomes.</p>
+        </div>
+      </div>
+    </section>
+    <section id="waitlist" class="pb-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="border border-black/20 p-6">
+          <h3 class="text-2xl font-bold">Join the Waitlist</h3>
+          <p class="mt-2">Be the first to know when we launch.</p>
+          <form class="mt-6 flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('Added to waitlist.');">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" required placeholder="you@email.com" class="focus-swiss flex-1 px-4 py-3 border border-black/20">
+            <button type="submit" class="focus-swiss px-6 py-3 bg-[#111111] text-white">Notify Me</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-black/10">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-sm text-black/60">© <span id="y"></span> basedandbankrupt</div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>basedandbankrupt — Soft Pastel Minimal</title>
+  <meta name="description" content="Back the last mile. Join the waitlist for basedandbankrupt.com.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23FFC2D1'/%3E%3Ctext x='50' y='58' text-anchor='middle' font-size='50' fill='%23222222' font-family='Sora,Arial,sans-serif'%3Eb%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'pastel-pink': '#FFC2D1',
+            'pastel-blue': '#B5EAEA',
+            'pastel-cream': '#FAF7F5',
+            'pastel-dark': '#222222'
+          },
+          fontFamily: {
+            sora: ['Sora', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            nunito: ['Nunito Sans', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          },
+          animation: {
+            'blob-float': 'float 20s ease-in-out infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px) scale(1)' },
+              '33%': { transform: 'translateY(-20px) scale(1.05)' },
+              '66%': { transform: 'translateY(10px) scale(0.95)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .animate-blob-float { animation: none; }
+    }
+    .focus-pastel:focus { outline: 2px solid #FFC2D1; outline-offset: 4px; }
+  </style>
+</head>
+<body class="bg-pastel-cream text-pastel-dark font-nunito">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-pastel-pink text-pastel-dark px-3 py-2 rounded-full">Skip to content</a>
+  
+  <header class="relative">
+    <div class="max-w-6xl mx-auto px-4 py-6 flex items-center justify-center">
+      <div class="flex items-center gap-3">
+        <span class="font-sora font-semibold text-xl">basedandbankrupt</span>
+        <span class="px-3 py-1 text-xs bg-pastel-blue rounded-full">beta</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <!-- Floating blob background -->
+      <div class="absolute inset-0 -z-10">
+        <svg class="absolute top-0 left-1/4 w-96 h-96 animate-blob-float opacity-30" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <path fill="#FFC2D1" d="M200,100 Q300,150 280,250 T200,350 Q100,300 120,200 T200,100 Z"/>
+        </svg>
+        <svg class="absolute bottom-0 right-1/4 w-64 h-64 animate-blob-float opacity-20" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" style="animation-delay: -5s">
+          <path fill="#B5EAEA" d="M200,120 Q280,180 260,260 T180,320 Q100,260 120,180 T200,120 Z"/>
+        </svg>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-4 py-20 md:py-32 text-center">
+        <h1 class="font-sora text-5xl md:text-7xl font-bold">
+          Back the last mile.
+        </h1>
+        <p class="mt-6 text-xl md:text-2xl max-w-2xl mx-auto">
+          Some projects just need a little push. Pick an item, cheer a founder on.
+        </p>
+        <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#waitlist" data-track="cta-primary" class="focus-pastel inline-flex items-center justify-center px-8 py-4 bg-pastel-pink text-pastel-dark rounded-full hover:scale-105 transition-transform">
+            Join the Waitlist
+          </a>
+          <a href="#features" class="focus-pastel inline-flex items-center justify-center px-8 py-4 bg-white/80 text-pastel-dark rounded-full hover:bg-white transition-colors">
+            Learn More
+          </a>
+        </div>
+
+        <!-- Shopping list preview -->
+        <div class="mt-16 max-w-md mx-auto">
+          <div class="bg-white/90 backdrop-blur rounded-2xl shadow-xl p-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-sm text-pastel-dark/60">Project Needs</span>
+              <span class="inline-flex items-center gap-1">
+                <svg class="w-4 h-4 text-pastel-pink" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                </svg>
+                <span class="text-sm">12 backers</span>
+              </span>
+            </div>
+            <div class="space-y-3">
+              <div class="flex items-center gap-3 p-3 bg-pastel-cream rounded-lg">
+                <div class="w-5 h-5 rounded-full border-2 border-pastel-blue"></div>
+                <span class="flex-1 text-sm">Custom illustrations</span>
+                <span class="text-xs px-2 py-1 bg-pastel-blue/20 rounded-full">$45</span>
+              </div>
+              <div class="flex items-center gap-3 p-3 bg-pastel-cream rounded-lg">
+                <div class="w-5 h-5 rounded-full border-2 border-pastel-pink"></div>
+                <span class="flex-1 text-sm">SSL certificate</span>
+                <span class="text-xs px-2 py-1 bg-pastel-pink/20 rounded-full">$15</span>
+              </div>
+              <div class="flex items-center gap-3 p-3 bg-pastel-cream rounded-lg opacity-50">
+                <div class="w-5 h-5 rounded-full bg-pastel-blue border-2 border-pastel-blue"></div>
+                <span class="flex-1 text-sm line-through">Email service (3mo)</span>
+                <span class="text-xs px-2 py-1 bg-green-200 rounded-full">Funded!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="bg-white/50">
+      <div class="max-w-6xl mx-auto px-4 py-20">
+        <h2 class="font-sora text-3xl md:text-4xl font-bold text-center">How it Works</h2>
+        <div class="mt-12 grid md:grid-cols-3 gap-8 text-center">
+          <div class="group">
+            <div class="w-20 h-20 mx-auto mb-4 bg-pastel-pink/20 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+              <svg class="w-10 h-10 text-pastel-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+              </svg>
+            </div>
+            <h3 class="font-sora font-semibold text-lg">Pick items you love</h3>
+            <p class="mt-2 text-sm text-pastel-dark/70">Browse project shopping lists and choose what to fund.</p>
+          </div>
+          <div class="group">
+            <div class="w-20 h-20 mx-auto mb-4 bg-pastel-blue/20 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+              <svg class="w-10 h-10 text-pastel-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <h3 class="font-sora font-semibold text-lg">Track progress in real-time</h3>
+            <p class="mt-2 text-sm text-pastel-dark/70">Watch as your contribution helps projects come to life.</p>
+          </div>
+          <div class="group">
+            <div class="w-20 h-20 mx-auto mb-4 bg-pastel-pink/20 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+              <svg class="w-10 h-10 text-pastel-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+              </svg>
+            </div>
+            <h3 class="font-sora font-semibold text-lg">Earn pastel badges</h3>
+            <p class="mt-2 text-sm text-pastel-dark/70">Collect cute rewards for backing creative projects.</p>
+          </div>
+        </div>
+        
+        <!-- Badge preview -->
+        <div class="mt-12 flex justify-center gap-3">
+          <div class="w-12 h-12 bg-pastel-pink/30 rounded-lg flex items-center justify-center">
+            <span class="text-xl">🌸</span>
+          </div>
+          <div class="w-12 h-12 bg-pastel-blue/30 rounded-lg flex items-center justify-center">
+            <span class="text-xl">🦋</span>
+          </div>
+          <div class="w-12 h-12 bg-pastel-pink/30 rounded-lg flex items-center justify-center">
+            <span class="text-xl">✨</span>
+          </div>
+          <div class="w-12 h-12 bg-pastel-blue/30 rounded-lg flex items-center justify-center">
+            <span class="text-xl">🌈</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist -->
+    <section id="waitlist">
+      <div class="max-w-2xl mx-auto px-4 py-20 text-center">
+        <h3 class="font-sora text-2xl font-bold">Join the Waitlist</h3>
+        <p class="mt-3 text-pastel-dark/70">Be the first to know when we launch.</p>
+        <form class="mt-8 flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="event.preventDefault(); alert('Welcome! You\'re on the list 💖');">
+          <label class="sr-only" for="email">Email</label>
+          <input id="email" type="email" required placeholder="your@email.com" class="focus-pastel flex-1 px-6 py-3 bg-white rounded-full placeholder-pastel-dark/40" />
+          <button type="submit" class="focus-pastel px-8 py-3 bg-pastel-pink text-pastel-dark rounded-full hover:scale-105 transition-transform">
+            Notify Me
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-pastel-dark/10">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-pastel-dark/60">
+      <p>© <span id="y"></span> basedandbankrupt — Made with 💖 for the indie web</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

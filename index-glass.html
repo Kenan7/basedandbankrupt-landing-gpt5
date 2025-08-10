@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>basedandbankrupt — Glassmorphism</title>
+  <meta name="description" content="A clear path to launch. Join the waitlist for basedandbankrupt.com.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%230EA5E9'/%3E%3Cstop offset='1' stop-color='%237C3AED'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' fill='url(%23g)'/%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { cyan: '#0EA5E9', violet: '#7C3AED' },
+          fontFamily: { urbanist: ['Urbanist','ui-sans-serif','system-ui','sans-serif'], inter: ['Inter','ui-sans-serif','system-ui','sans-serif'] },
+          backdropBlur: { xs: '2px' }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    .focus-glass:focus { outline: 2px solid #7C3AED; outline-offset: 4px; }
+    .glass { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); backdrop-filter: blur(10px); }
+    @supports not ((-webkit-backdrop-filter: none) or (backdrop-filter: none)) { .glass { background: rgba(255,255,255,0.85); } }
+  </style>
+</head>
+<body class="min-h-screen font-inter" style="background: radial-gradient(1200px 800px at 20% 0%, #0EA5E9 0%, transparent 60%), radial-gradient(1200px 800px at 100% 50%, #7C3AED 0%, transparent 60%), #0f1220; color: #E2E8F0;">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-white/80 text-gray-900 px-3 py-2 rounded">Skip to content</a>
+
+  <header class="py-6">
+    <div class="max-w-6xl mx-auto px-4 flex items-center justify-between">
+      <span class="font-urbanist text-xl tracking-wide">basedandbankrupt</span>
+      <nav class="text-sm">
+        <a href="#features" class="hover:underline">Features</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section>
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="font-urbanist text-5xl md:text-6xl font-bold">A clear path to launch.</h1>
+          <p class="mt-5 text-lg text-slate-300">Back specific needs, not vague promises.</p>
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a href="#waitlist" data-track="cta-primary" class="focus-glass inline-flex px-6 py-3 glass rounded text-white hover:bg-white/20">Join the Waitlist</a>
+            <a href="#features" class="focus-glass inline-flex px-6 py-3 border border-white/20 rounded hover:bg-white/10">Learn More</a>
+          </div>
+        </div>
+        <div aria-hidden="true">
+          <div class="glass rounded-xl p-6">
+            <div class="flex items-center justify-between text-sm text-slate-300">
+              <span>Project Needs</span>
+              <span>alpha.app</span>
+            </div>
+            <div class="mt-4 space-y-3">
+              <div class="flex items-center justify-between bg-white/5 rounded-lg p-3">
+                <span>CDN credits</span>
+                <span class="px-2 py-1 bg-white/10 rounded">$20</span>
+              </div>
+              <div class="flex items-center justify-between bg-white/5 rounded-lg p-3">
+                <span>UI icons</span>
+                <span class="px-2 py-1 bg-white/10 rounded">$25</span>
+              </div>
+              <div class="flex items-center justify-between bg-white/5 rounded-lg p-3 opacity-50">
+                <span class="line-through">Logo design</span>
+                <span class="px-2 py-1 bg-green-500/20 text-green-300 rounded">Funded</span>
+              </div>
+            </div>
+            <div class="mt-5">
+              <div class="h-1 bg-white/10 rounded">
+                <div class="h-full bg-gradient-to-r from-cyan to-violet" style="width: 33%"></div>
+              </div>
+              <div class="mt-2 text-xs text-slate-400 text-right">1/3 complete</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+      <div class="max-w-6xl mx-auto px-4 py-20">
+        <h2 class="font-urbanist text-3xl md:text-4xl font-bold text-center">How it works</h2>
+        <div class="mt-10 grid md:grid-cols-3 gap-6">
+          <div class="glass rounded-xl p-6">
+            <div class="text-2xl mb-2">🔍</div>
+            <h3 class="font-semibold">Transparent lists</h3>
+            <p class="text-slate-300 mt-1">Know exactly where your money goes.</p>
+          </div>
+          <div class="glass rounded-xl p-6">
+            <div class="text-2xl mb-2">⏱️</div>
+            <h3 class="font-semibold">Track fulfillment</h3>
+            <p class="text-slate-300 mt-1">See items get funded in real-time.</p>
+          </div>
+          <div class="glass rounded-xl p-6">
+            <div class="text-2xl mb-2">🏅</div>
+            <h3 class="font-semibold">Badge gallery</h3>
+            <p class="text-slate-300 mt-1">Collect and display your support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist -->
+    <section id="waitlist" class="pb-20">
+      <div class="max-w-2xl mx-auto px-4">
+        <div class="glass rounded-xl p-8">
+          <h3 class="font-urbanist text-2xl font-bold">Join the Waitlist</h3>
+          <p class="mt-2 text-slate-300">Be the first to know when we launch.</p>
+          <form class="mt-6 flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('Welcome aboard ✨');">
+            <label for="email" class="sr-only">Email</label>
+            <input id="email" type="email" required placeholder="you@email.com" class="focus-glass flex-1 px-4 py-3 rounded bg-white/10 border border-white/20 placeholder-slate-400">
+            <button type="submit" class="focus-glass px-6 py-3 rounded bg-white/10 border border-white/20 hover:bg-white/20">Notify Me</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-slate-400">© <span id="y"></span> basedandbankrupt</div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

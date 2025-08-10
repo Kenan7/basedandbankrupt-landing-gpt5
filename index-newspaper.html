@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>basedandbankrupt — Editorial Edition</title>
+  <meta name="description" content="Patrons of the Almost-Finished. Join the waitlist for basedandbankrupt.com.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F5F5F5'/%3E%3Ctext x='50' y='58' text-anchor='middle' font-size='50' fill='%23111111' font-family='serif'%3EB%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            baskerville: ['Libre Baskerville', 'Georgia', 'serif'],
+            source: ['Source Sans 3', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    .halftone {
+      position: relative;
+      background-image: radial-gradient(circle, #111 20%, transparent 20%);
+      background-size: 4px 4px;
+      opacity: 0.03;
+      pointer-events: none;
+    }
+    .column-rule {
+      column-rule: 1px solid #111;
+      column-gap: 2rem;
+    }
+    .drop-cap::first-letter {
+      float: left;
+      font-size: 4rem;
+      line-height: 3rem;
+      padding-right: 0.25rem;
+      margin-top: -0.1rem;
+      font-weight: 700;
+    }
+    .focus-news:focus { outline: 2px solid #111; outline-offset: 2px; }
+  </style>
+</head>
+<body class="bg-stone-50 text-gray-900 font-source">
+  <div class="halftone fixed inset-0 z-0"></div>
+  
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-gray-900 text-white px-3 py-2">Skip to content</a>
+  
+  <!-- Masthead -->
+  <header class="relative z-10 border-b-4 border-double border-gray-900">
+    <div class="max-w-7xl mx-auto px-4 py-6">
+      <div class="text-center">
+        <div class="text-xs uppercase tracking-[0.3em] text-gray-600">Est. 2025 • Digital Edition</div>
+        <h1 class="font-baskerville text-5xl md:text-7xl mt-2">basedandbankrupt</h1>
+        <div class="text-xs uppercase tracking-[0.2em] text-gray-600 mt-2">Where Tiny Funds Meet Big Dreams</div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="relative z-10">
+    <!-- Hero as Front Page -->
+    <section class="border-b border-gray-900">
+      <div class="max-w-7xl mx-auto px-4 py-12 md:py-16">
+        <div class="grid md:grid-cols-12 gap-8">
+          <!-- Lead story -->
+          <div class="md:col-span-7">
+            <div class="border-b-2 border-gray-900 pb-2 mb-4">
+              <span class="text-xs uppercase tracking-widest">Breaking</span>
+            </div>
+            <h2 class="font-baskerville text-4xl md:text-5xl leading-tight">
+              Patrons of the Almost-Finished.
+            </h2>
+            <div class="mt-6 text-lg leading-relaxed drop-cap">
+              <p>
+                Back the exact things scrappy founders need — no mystery funds. In an era of complex venture capital and abstract investments, a new model emerges: itemized backing for concrete needs.
+              </p>
+            </div>
+            <div class="mt-8 flex gap-4">
+              <a href="#waitlist" data-track="cta-primary" class="focus-news px-6 py-3 bg-gray-900 text-white hover:bg-gray-700 transition-colors">
+                Subscribe to Waitlist
+              </a>
+              <a href="#features" class="focus-news px-6 py-3 border border-gray-900 hover:bg-gray-100 transition-colors">
+                Read More
+              </a>
+            </div>
+          </div>
+
+          <!-- Sidebar "classified" -->
+          <div class="md:col-span-5">
+            <div class="border-4 border-gray-900 p-6">
+              <div class="text-center mb-4">
+                <div class="text-xs uppercase tracking-widest border-b border-gray-900 pb-2">Public Notice</div>
+              </div>
+              <h3 class="font-baskerville text-xl mb-4">Current Shopping Lists</h3>
+              <div class="space-y-4 text-sm">
+                <div class="pb-3 border-b border-gray-400">
+                  <div class="flex justify-between font-semibold">
+                    <span>Project Alpha</span>
+                    <span>3 items</span>
+                  </div>
+                  <ul class="mt-2 space-y-1 text-gray-600">
+                    <li>• Domain renewal — $12</li>
+                    <li>• SSL certificate — $40</li>
+                    <li>• Email service — $15/mo</li>
+                  </ul>
+                </div>
+                <div class="pb-3 border-b border-gray-400">
+                  <div class="flex justify-between font-semibold">
+                    <span>Project Beta</span>
+                    <span>2 items</span>
+                  </div>
+                  <ul class="mt-2 space-y-1 text-gray-600">
+                    <li>• Logo design — $75</li>
+                    <li>• Database hosting — $20/mo</li>
+                  </ul>
+                </div>
+                <div class="text-center pt-2">
+                  <span class="text-xs uppercase tracking-wider">More Inside →</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pull quote -->
+        <div class="mt-12 py-8 border-y border-gray-900">
+          <blockquote class="text-center">
+            <p class="font-baskerville text-2xl md:text-3xl italic">
+              "Sometimes a project just needs twelve dollars and a prayer."
+            </p>
+            <cite class="block mt-4 text-sm uppercase tracking-wider not-italic">— Anonymous Founder</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features as Column Layout -->
+    <section id="features" class="border-b border-gray-900">
+      <div class="max-w-7xl mx-auto px-4 py-12">
+        <h2 class="font-baskerville text-3xl text-center mb-8">The Details</h2>
+        <div class="md:columns-3 column-rule space-y-6 md:space-y-0">
+          <div class="break-inside-avoid mb-6">
+            <h3 class="font-baskerville text-xl mb-2">Itemized Transparency</h3>
+            <p class="text-gray-700 leading-relaxed">
+              Every dollar traced to its purpose. No ambiguous "runway" or "burn rate" — just clear, specific needs met with direct support.
+            </p>
+          </div>
+          <div class="break-inside-avoid mb-6">
+            <h3 class="font-baskerville text-xl mb-2">Credible Receipts</h3>
+            <p class="text-gray-700 leading-relaxed">
+              Documentation of every transaction. Backers receive proof of purchase, founders maintain trust through radical transparency.
+            </p>
+          </div>
+          <div class="break-inside-avoid mb-6">
+            <h3 class="font-baskerville text-xl mb-2">Public Acknowledgments</h3>
+            <p class="text-gray-700 leading-relaxed">
+              Recognition in the public record. Your support becomes part of the project's permanent history, a badge of early belief.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist as Subscription -->
+    <section id="waitlist">
+      <div class="max-w-3xl mx-auto px-4 py-16">
+        <div class="border-4 border-double border-gray-900 p-8 text-center">
+          <h3 class="font-baskerville text-2xl mb-2">Subscribe for Updates</h3>
+          <p class="text-gray-600 mb-6">Be notified when our platform launches.</p>
+          <form class="max-w-md mx-auto" onsubmit="event.preventDefault(); alert('Subscription confirmed. Check your inbox for details.');">
+            <div class="flex flex-col sm:flex-row gap-3">
+              <label class="sr-only" for="email">Email Address</label>
+              <input 
+                id="email" 
+                type="email" 
+                required 
+                placeholder="your.email@address.com" 
+                class="focus-news flex-1 px-4 py-3 border border-gray-900 bg-white"
+              />
+              <button type="submit" class="focus-news px-6 py-3 bg-gray-900 text-white hover:bg-gray-700 transition-colors">
+                Subscribe
+              </button>
+            </div>
+          </form>
+          <p class="mt-4 text-xs text-gray-500">Weekly dispatch. No advertisements.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 border-t-4 border-double border-gray-900">
+    <div class="max-w-7xl mx-auto px-4 py-6 text-center text-xs uppercase tracking-wider text-gray-600">
+      <p>© <span id="y"></span> basedandbankrupt • All Rights Reserved • Published on the World Wide Web</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

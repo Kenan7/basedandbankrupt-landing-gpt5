@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>basedandbankrupt — Cozy Hand-Drawn</title>
+  <meta name="description" content="Help ship the last 10%. Join the waitlist for basedandbankrupt.com.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23FFF7E9'/%3E%3Ctext x='50' y='58' text-anchor='middle' font-size='50' fill='%232D2A26' font-family='DM Serif Display,serif'%3Eb%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { paper: '#FFF7E9', ink: '#2D2A26', orange: '#FF9F1C', teal: '#2EC4B6' },
+          fontFamily: { dmserif: ['DM Serif Display','Georgia','serif'], worksans: ['Work Sans','ui-sans-serif','system-ui','sans-serif'] },
+          animation: { jitter: 'jitter 120ms ease-in-out', scribble: 'scribble 8s linear infinite' },
+          keyframes: { jitter: { '0%,100%': { transform: 'translate(0,0)' }, '25%': { transform: 'translate(1px,-1px)' }, '50%': { transform: 'translate(-1px,1px)' }, '75%': { transform: 'translate(1px,1px)' } }, scribble: { '0%': { strokeDashoffset: '0' }, '100%': { strokeDashoffset: '1000' } } }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital,wght@0,400;1,400&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    .hand-outline { box-shadow: inset 0 0 0 2px #2D2A26; border-radius: 12px; }
+    .focus-hand:focus { outline: 3px dashed #FF9F1C; outline-offset: 4px; }
+    .sketch-line { stroke: #2D2A26; stroke-width: 2; fill: none; stroke-dasharray: 10 6; }
+  </style>
+</head>
+<body class="bg-paper text-ink font-worksans">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-orange text-ink px-3 py-2">Skip to content</a>
+  <header class="py-6">
+    <div class="max-w-6xl mx-auto px-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="font-dmserif text-2xl">basedandbankrupt</span>
+        <span class="px-2 py-1 text-xs hand-outline">sketch</span>
+      </div>
+      <nav class="text-sm">
+        <a href="#features" class="underline">Features</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section>
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="font-dmserif text-5xl md:text-6xl leading-tight">
+            Help ship the last 10%.
+          </h1>
+          <p class="mt-4 text-xl">Founders share what they need. You pick the pieces you want to fund.</p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#waitlist" data-track="cta-primary" class="focus-hand inline-flex px-6 py-3 bg-ink text-paper hand-outline hover:bg-orange hover:text-ink transition-colors">Join the Waitlist</a>
+            <a href="#features" class="focus-hand inline-flex px-6 py-3 bg-paper text-ink hand-outline hover:bg-ink hover:text-paper transition-colors">Learn More</a>
+          </div>
+        </div>
+        <div aria-hidden="true">
+          <div class="relative p-6 hand-outline bg-paper">
+            <svg class="absolute -top-6 -left-6 w-24 h-24 rotate-6" viewBox="0 0 100 100" aria-hidden="true">
+              <path class="sketch-line animate-scribble" d="M10 80 Q 52 10 90 60" />
+            </svg>
+            <div class="flex items-center justify-between">
+              <span class="text-xs uppercase">Sketch List</span>
+              <span class="text-xs">Project: doodle.dev</span>
+            </div>
+            <ul class="mt-4 space-y-3">
+              <li class="flex items-center gap-3">
+                <input type="checkbox" disabled class="w-5 h-5 border-2 border-ink bg-paper"/>
+                <span class="flex-1">Logo sketch pack</span>
+                <span class="text-xs hand-outline px-2 py-1">$30</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <input type="checkbox" disabled class="w-5 h-5 border-2 border-ink bg-paper"/>
+                <span class="flex-1">Icon set (hand-drawn)</span>
+                <span class="text-xs hand-outline px-2 py-1">$25</span>
+              </li>
+              <li class="flex items-center gap-3 opacity-60">
+                <input type="checkbox" checked disabled class="w-5 h-5 border-2 border-ink bg-orange"/>
+                <span class="flex-1 line-through">Coffee for sprint</span>
+                <span class="text-xs hand-outline px-2 py-1">Funded ✓</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="">
+      <div class="max-w-6xl mx-auto px-4 py-16">
+        <h2 class="font-dmserif text-3xl md:text-4xl">Why Back This Way?</h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="hand-outline p-6">
+            <div class="text-sm uppercase">Doodle badges</div>
+            <p class="mt-2">Collect sketchy, lovable badges as you back items.</p>
+          </div>
+          <div class="hand-outline p-6">
+            <div class="text-sm uppercase">Progress sketches</div>
+            <p class="mt-2">See hand-drawn updates that make you smile.</p>
+          </div>
+          <div class="hand-outline p-6">
+            <div class="text-sm uppercase">Honest updates</div>
+            <p class="mt-2">Transparent lists, transparent progress.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist -->
+    <section id="waitlist">
+      <div class="max-w-6xl mx-auto px-4 pb-16">
+        <div class="hand-outline p-6 md:p-8">
+          <h3 class="font-dmserif text-2xl">Join the Waitlist</h3>
+          <p class="mt-2">Drop your email. We’ll ping you when we open up.</p>
+          <form class="mt-6 flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('Thanks! You\'re on the list.');">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" required placeholder="you@internet.com" class="focus-hand hand-outline px-4 py-3 w-full bg-paper" />
+            <button type="submit" class="focus-hand px-6 py-3 bg-ink text-paper hand-outline hover:bg-orange hover:text-ink transition-colors">Notify Me</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-ink/20">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-sm flex items-center justify-between">
+      <span>© <span id="y"></span> basedandbankrupt</span>
+      <span class="opacity-70">Drawn with love</span>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
