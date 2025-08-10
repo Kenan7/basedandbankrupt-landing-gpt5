@@ -12,56 +12,147 @@
       theme: {
         extend: {
           animation: {
-            'fade-in': 'fadeIn 0.5s ease-in-out',
-            'slide-up': 'slideUp 0.5s ease-out'
+            'fade-in': 'fadeIn 0.8s ease-in-out',
+            'slide-up': 'slideUp 0.6s ease-out',
+            'slide-up-delay': 'slideUp 0.6s ease-out 0.1s both',
+            'slide-up-delay-2': 'slideUp 0.6s ease-out 0.2s both',
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-glow': 'pulseGlow 4s ease-in-out infinite',
+            'card-shimmer': 'cardShimmer 2s infinite'
           },
           keyframes: {
             fadeIn: {
-              '0%': { opacity: '0' },
-              '100%': { opacity: '1' }
+              '0%': { opacity: '0', transform: 'translateY(30px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' }
             },
             slideUp: {
-              '0%': { transform: 'translateY(20px)', opacity: '0' },
+              '0%': { transform: 'translateY(30px)', opacity: '0' },
               '100%': { transform: 'translateY(0)', opacity: '1' }
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-10px)' }
+            },
+            pulseGlow: {
+              '0%, 100%': { 
+                boxShadow: '0 0 20px rgba(102, 126, 234, 0.4)',
+                transform: 'scale(1)'
+              },
+              '50%': { 
+                boxShadow: '0 0 40px rgba(102, 126, 234, 0.8)',
+                transform: 'scale(1.02)'
+              }
+            },
+            cardShimmer: {
+              '0%': { 
+                backgroundPosition: '-200px 0' 
+              },
+              '100%': { 
+                backgroundPosition: 'calc(200px + 100%) 0' 
+              }
             }
           }
         }
       }
     }
   </script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     .card-hover {
-      transition: all 0.3s ease;
+      transition: all 0.1s ease;
+      border: 3px solid #000;
     }
     .card-hover:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      transform: translateY(-3px);
+      box-shadow: 6px 6px 0px #000;
     }
-    .gradient-text {
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+    .brutal-text {
+      color: #000;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+    }
+    .brutal-bg {
+      background: #fff;
+    }
+    .brutal-accent {
+      background: #ff0000;
+      color: #fff;
+    }
+    .brutal-border {
+      border: 4px solid #000;
+    }
+    .brutal-button {
+      background: #000;
+      color: #fff;
+      border: none;
+      padding: 12px 24px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      transition: all 0.1s ease;
+    }
+    .brutal-button:hover {
+      background: #ff0000;
+      transform: translate(-2px, -2px);
+      box-shadow: 4px 4px 0px #000;
+    }
+    .grid-overlay {
+      background-image: 
+        linear-gradient(#000 1px, transparent 1px),
+        linear-gradient(90deg, #000 1px, transparent 1px);
+      background-size: 20px 20px;
+      opacity: 0.1;
     }
   </style>
 </head>
-<body class="bg-gray-50 font-['Inter',sans-serif]">
-  <div class="min-h-screen py-12 px-4">
-    <div class="max-w-7xl mx-auto">
-      <!-- Header -->
-      <div class="text-center mb-12 animate-fade-in">
-        <h1 class="text-5xl font-bold mb-4 gradient-text">basedandbankrupt</h1>
-        <p class="text-xl text-gray-600 mb-2">Landing Page Style Switcher</p>
-        <p class="text-gray-500">Choose a variation to preview the different designs</p>
+<body class="bg-white font-['Inter',sans-serif]">
+  <div class="grid-overlay fixed inset-0 pointer-events-none"></div>
+  
+  <div class="min-h-screen">
+    <!-- Brutalist Hero Section -->
+    <div class="brutal-bg py-16 px-4 relative">
+      <div class="max-w-6xl mx-auto">
+        <!-- Brutalist Header -->
+        <div class="text-center mb-16">
+          <!-- Status Bar -->
+          <div class="brutal-accent inline-block px-6 py-2 mb-8">
+            <span class="brutal-text text-sm">⬛ 20 VARIATIONS ONLINE</span>
+          </div>
+          
+          <!-- Main Title -->
+          <h1 class="text-7xl md:text-8xl font-black mb-8 tracking-tighter">
+            <div class="brutal-text leading-none">BASED</div>
+            <div class="brutal-text leading-none">&</div>
+            <div class="brutal-text leading-none">BANKRUPT</div>
+          </h1>
+          
+          <!-- Subtitle Block -->
+          <div class="brutal-border p-8 mb-8 bg-white mx-auto max-w-3xl">
+            <p class="text-2xl font-black mb-4 brutal-text">LANDING PAGE STYLE SWITCHER</p>
+            <p class="text-lg font-medium text-gray-700">PICK A DESIGN. ANY DESIGN. SAME CONTENT, DIFFERENT ATTITUDE.</p>
+          </div>
+          
+          <!-- Action Blocks -->
+          <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <button class="brutal-button">
+              ↓ CHOOSE YOUR STYLE ↓
+            </button>
+          </div>
+        </div>
       </div>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="px-4 pb-12">
+      <div class="max-w-7xl mx-auto">
 
       <!-- Grid of variations -->
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 animate-slide-up">
         
         <!-- Brutalist -->
         <a href="index-brutalist.html" class="block group">
-          <div class="card-hover bg-white rounded-lg overflow-hidden border-2 border-gray-200 hover:border-gray-400">
+        <div class="card-hover bg-white overflow-hidden">
             <div class="h-48 relative overflow-hidden bg-black">
               <div class="absolute inset-0 flex items-center justify-center">
                 <div class="text-center">
@@ -528,41 +619,74 @@
 
       </div>
 
-      <!-- Info section -->
-      <div class="mt-16 text-center animate-fade-in">
-        <div class="inline-flex items-center gap-2 px-6 py-3 bg-gray-100 rounded-full text-sm text-gray-600">
-          <span>💡</span>
-          <span>Each variation uses the same content but different visual styles</span>
-        </div>
-      </div>
-
-      <!-- Quick stats -->
-      <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-        <div class="text-center">
-          <div class="text-2xl font-bold text-gray-900">20</div
-          <div class="text-sm text-gray-600">Variations</div>
-        </div>
-        <div class="text-center">
-          <div class="text-2xl font-bold text-gray-900">Hero + Features</div>
-          <div class="text-sm text-gray-600">Sections</div>
-        </div>
-        <div class="text-center">
-          <div class="text-2xl font-bold text-gray-900">Waitlist</div>
-          <div class="text-sm text-gray-600">CTA Focus</div>
-        </div>
-        <div class="text-center">
-          <div class="text-2xl font-bold text-gray-900">Responsive</div>
-          <div class="text-sm text-gray-600">All Devices</div>
+      <!-- Brutalist Info Section -->
+      <div class="mt-20">
+        <div class="max-w-6xl mx-auto">
+          <!-- Info Block -->
+          <div class="brutal-border p-8 mb-12 bg-white text-center">
+            <p class="text-xl font-black brutal-text mb-2">⬛ SAME CONTENT, DIFFERENT ATTITUDE ⬛</p>
+            <p class="text-base font-medium text-gray-700">EACH VARIATION USES IDENTICAL CONTENT BUT COMPLETELY DIFFERENT VISUAL APPROACH.</p>
+          </div>
+          
+          <!-- Brutalist Stats Grid -->
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="brutal-border bg-white p-6 card-hover">
+              <div class="text-4xl font-black brutal-text mb-2">20</div>
+              <div class="text-sm font-bold brutal-text">STYLES</div>
+              <div class="text-xs text-gray-600 mt-1 font-medium">BRUTALIST → PREMIUM</div>
+            </div>
+            
+            <div class="brutal-border bg-white p-6 card-hover">
+              <div class="text-4xl font-black brutal-text mb-2">⚡</div>
+              <div class="text-sm font-bold brutal-text">SPEED</div>
+              <div class="text-xs text-gray-600 mt-1 font-medium">PURE HTML + CSS</div>
+            </div>
+            
+            <div class="brutal-border bg-white p-6 card-hover">
+              <div class="text-4xl font-black brutal-text mb-2">📱</div>
+              <div class="text-sm font-bold brutal-text">MOBILE</div>
+              <div class="text-xs text-gray-600 mt-1 font-medium">ALL SCREEN SIZES</div>
+            </div>
+            
+            <div class="brutal-border bg-white p-6 card-hover">
+              <div class="text-4xl font-black brutal-text mb-2">🎨</div>
+              <div class="text-sm font-bold brutal-text">TAILWIND</div>
+              <div class="text-xs text-gray-600 mt-1 font-medium">UTILITY-FIRST CSS</div>
+            </div>
+          </div>
+          
+          <!-- Final CTA -->
+          <div class="mt-16 text-center">
+            <div class="brutal-border p-8 bg-white mb-8">
+              <p class="text-xl font-black brutal-text mb-4">PICK YOUR STYLE. CLICK A CARD.</p>
+              <p class="text-base font-medium text-gray-700">NO SIGNUP. NO BULLSH*T. JUST DESIGN.</p>
+            </div>
+            
+            <div class="flex items-center justify-center gap-2">
+              <div class="w-3 h-3 brutal-accent"></div>
+              <span class="brutal-text text-sm">ALL 20 VARIATIONS LIVE</span>
+              <div class="w-3 h-3 brutal-accent"></div>
+            </div>
+          </div>
         </div>
       </div>
 
     </div>
   </div>
 
-  <footer class="mt-20 py-8 border-t border-gray-200">
-    <div class="text-center text-sm text-gray-600">
-      <p>basedandbankrupt.com — Landing Page Variations</p>
-      <p class="mt-2">Built with HTML, CSS (Tailwind), and minimal JS</p>
+  <footer class="mt-20 py-12 brutal-border border-t-4 bg-white">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <div class="brutal-border p-6 bg-white inline-block">
+        <p class="brutal-text text-base mb-2">BASEDANDBANKRUPT.COM</p>
+        <p class="text-sm font-medium text-gray-700">BUILT WITH HTML + TAILWIND CSS</p>
+        <div class="flex items-center justify-center gap-2 mt-3">
+          <div class="w-2 h-2 brutal-accent"></div>
+          <span class="brutal-text text-xs">NO FRAMEWORKS</span>
+          <div class="w-2 h-2 brutal-accent"></div>
+          <span class="brutal-text text-xs">NO BULLSH*T</span>
+          <div class="w-2 h-2 brutal-accent"></div>
+        </div>
+      </div>
     </div>
   </footer>
 </body>
